@@ -7,4 +7,4 @@ Quarta-Feira(2/12)
 
 * Organizar os requisitos do catálogo.
 
-* Fechar as regras do estoque (já definimos o fracionamento e as perdas).
+* Definir as regras do estoque.
